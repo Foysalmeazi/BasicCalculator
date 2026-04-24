@@ -151,7 +151,7 @@ def main():
         elif op == '/':
             result = calc.divide(a, b)
         else:
-            print("Invalid operator")
+            print("You Entered Invalid operator")
             continue
 
         if result is not None:
