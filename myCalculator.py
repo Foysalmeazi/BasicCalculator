@@ -28,7 +28,7 @@ class Calculator:
             try:
                 return float(input(msg))
             except ValueError:
-                print("Invalid input. Enter a number.")
+                print("Invalid input. Enter a valid number.")
 
     def add(self, a, b): return a + b
     def subtract(self, a, b): return a - b
